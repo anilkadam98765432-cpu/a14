@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anklora.com/sitemap.xml
